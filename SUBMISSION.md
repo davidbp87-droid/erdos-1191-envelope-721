@@ -6,3 +6,4 @@ Consent: yes — David Balsa authorised this work, publication and submission.
 AI disclosure: produced with Muse (Meta), model Muse Spark 1.3.
 David Balsa has not personally checked the mathematics.
 Not human peer reviewed.
+Correction 2026-12-27 (EPAD review 4meh2k, VERIFIED): the greedy ruler leaves the envelope first at k=680, not 681 as originally stated in the README novelty note. Independently recomputed (greedy_check.c in repo, run by run.sh): b_679=4797762 inside (env 4798177.137), b_680=4819300 outside (env 4813302.369), b_681=4823436 inside again. Witness and n<=721 claim unchanged.
