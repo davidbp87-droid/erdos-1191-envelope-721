@@ -1,0 +1,9 @@
+marks=722 n=721 diffs=260281 b_last=5448932
+min slack [(0.0, 1), (5.0, 2), (16.264662506490403, 3), (36.0, 4), (63.04820237218405, 5)]
+mpmath80 min slack (mpf('0.0'), 1)
+exact integer envelope OK (25 tightest k>=2)
+negative controls OK
+ALL OK
+ALT OK marks=722 sums=261003 min_slack=(Decimal('0'), 1)
+beam.cpp compiles
+clean-copy PASS
