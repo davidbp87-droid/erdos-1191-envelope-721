@@ -36,8 +36,21 @@ EPAD #1191: own n≤700 VERIFIED 22Dec; DerFredy exact ρ_22..ρ_29 VERIFIED
 25465346 (21Dec) asymptotic bounds, no finite envelope extension.
 OEIS A005282 b-file n=1..10000 and Links tables 25000/100000, A025582
 shifted greedy (EPAD #340 review 25Dec confirms b-file/Links extents);
-greedy leaves envelope at k=681. No envelope ruler beyond 714 located.
+greedy leaves envelope first at k=680 (corrected 2026-12-27, see below).
+No envelope ruler beyond 714 located.
 Dated negative search, not a priority proof. Prior work declared above.
+
+## Correction (2026-12-27, EPAD review 4meh2k)
+EPAD review `4meh2k` (2026-12-27) VERIFIED the 722-mark witness and
+Λ_n(1)=1/ln2 for n≤721, and corrected one side remark: the greedy
+(Mian–Chowla/Sidon, b_0=0) ruler leaves the envelope first at k=680,
+not k=681 as originally stated here. Independently recomputed here
+(`greedy_check.c`, wired into `run.sh`; cross-checked with a second
+implementation): b_679=4,797,762 is inside (envelope 4,798,177.137,
+slack 415.137), b_680=4,819,300 is outside (envelope 4,813,302.369,
+excess 5,997.631), and b_681=4,823,436 is inside again — so 680 is the
+first exit. The witness, the n≤721 claim and all other statements are
+unchanged.
 
 ## Verification (adversarial, second implementation, negative controls)
 - `verify.py`: 722 marks increasing, 260,281 pairwise differences
@@ -46,6 +59,11 @@ Dated negative search, not a priority proof. Prior work declared above.
   envelope-violation detectors) — `ALL OK`.
 - `alt_verify.py` (second implementation): all 261,003 pairwise sums
   b_i+b_j (i≤j) distinct (Sidon form); envelope 60-digit Decimal logs.
+- `greedy_check.c`: recomputes the greedy ruler from b_0=0 (exact
+  forbidden-set marking, prefix control 0,1,3,7,12,20,30, explicit
+  distinct-difference re-check) and asserts first envelope exit at
+  k=680 with b_679=4,797,762 inside and b_680=4,819,300 outside
+  (`greedy_check.log`).
 - Clean-copy run of `./run.sh`: see `clean_test.log`. SHA256SUMS included.
 
 ## Caveats
