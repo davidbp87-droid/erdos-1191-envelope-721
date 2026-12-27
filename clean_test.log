@@ -5,5 +5,15 @@ exact integer envelope OK (25 tightest k>=2)
 negative controls OK
 ALL OK
 ALT OK marks=722 sums=261003 min_slack=(Decimal('0'), 1)
+k=675 b_k=4714961 env=4737927.595 b_k-env=-22966.595 inside
+k=676 b_k=4728229 env=4752952.281 b_k-env=-24723.281 inside
+k=677 b_k=4733953 env=4768002.098 b_k-env=-34049.098 inside
+k=678 b_k=4744118 env=4783077.048 b_k-env=-38959.048 inside
+k=679 b_k=4797762 env=4798177.137 b_k-env=-415.137 inside
+k=680 b_k=4819300 env=4813302.369 b_k-env=5997.631 OUTSIDE
+k=681 b_k=4823436 env=4828452.747 b_k-env=-5016.747 inside
+k=682 b_k=4850996 env=4843628.277 b_k-env=7367.723 OUTSIDE
+marks=683 diffs=232903 first_exit=680 b_679=4797762 b_680=4819300 b_681=4823436
+GREEDY CHECK OK: greedy ruler first leaves envelope at k=680 (not 681)
 beam.cpp compiles
-clean-copy PASS
+clean-copy PASS 2026-12-27 (after k=680 correction; ./run.sh in fresh copy)
